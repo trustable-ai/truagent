@@ -60,6 +60,13 @@ python3 .agents/skills/create-agent/scripts/agent.py --help
    python3 .agents/skills/create-agent/scripts/agent.py run repo-issues
    ```
 
+   To read what it saved, list its runs and then open one with its `id`:
+
+   ```bash
+   curl -s "http://localhost:5173/api/my/v1/agents?agent=repo-issues"
+   curl -s "http://localhost:5173/api/my/v1/agents?agent=repo-issues&run=ID"
+   ```
+
 5. Only when a run is done, schedule it. The schedule is an interval or a cron
    expression, in the time zone of the machine:
 
