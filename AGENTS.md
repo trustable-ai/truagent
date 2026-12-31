@@ -1121,7 +1121,11 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-Trustable Workspace is a React frontend. The frontend uses Vite, TypeScript, TailwindCSS, and shadcn/ui components.
+truagent shows the results of agents: functions that run on a schedule and save their output in the data bucket. The frontend uses Vite, TypeScript, TailwindCSS, and shadcn/ui components.
+
+## Agents
+
+When the user asks for an agent, or for anything that must be done regularly, read `.agents/skills/create-agent/SKILL.md` first and follow it. Create, run, schedule and remove agents only with its tool, `.agents/skills/create-agent/scripts/agent.py`: it generates their `__main__.py`, so do not use `action_new` for them. A new agent gets its tab by itself: do not change `src/`. The UI only shows results: do not add a chat, or controls to run or schedule agents, unless the user asks for them.
 
 ## Commands
 
